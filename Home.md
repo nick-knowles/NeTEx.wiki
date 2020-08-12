@@ -18,7 +18,7 @@ A NeTEx conformant  XML document must [[contain a reference to the schema root .
 
 # NeTEx Release Versions
 
-Historically, NeTEx has used an informal  point release system, with major releases indicated by a major number (e.g. v1.0) and interim releases indicated by subnumber e.g. v1.12. Interim releases are mostly small, backwards compatible fixes.  The release number is used in the directory structure so that it is possible to host multiple versions on the same  computer at the same time. 
+Historically, NeTEx has used an informal  point release system, with major releases indicated by a major number (e.g. v1.0) and interim releases indicated by subnumber e.g. v1.12. CEN documentation Interim releases are mostly small, backwards compatible fixes.  The release number is used in the directory structure so that it is possible to host multiple versions on the same  computer at the same time. 
 
 
 There is thus a separate set of subdirectories for each release
@@ -30,11 +30,11 @@ There is thus a separate set of subdirectories for each release
  	\GitHub\NeTEx\schema\1.00\...     August 2018 Version 1
 
 ## Semantic versioning
-From September 2020 the  NeTEx will follow the more  formal [Semantic Versioning model](https://semver.org/), summarised as follows.
+From September 2020 the  NeTEx schema will follow the more  formal [Semantic Versioning model](https://semver.org/), summarised as follows.
 
 Given a version number MAJOR.MINOR.PATCH, increment the:
 
-* MAJOR version when you make incompatible API changes,
-* MINOR version when you add functionality in a  [[BackwardsCompatibility| Backwards compatibility   ]]  manner,  
-* PATCH version when you make backwards compatible bug fixes.
+ * MAJOR version when you make incompatible API changes, (And also to accompany new versions of the  CEN Specification).
+ * MINOR version when you add functionality in a  [[BackwardsCompatibility| Backwards compatibility   ]]  manner,  
+ * PATCH version when you make backwards compatible bug fixes.
  
