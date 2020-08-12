@@ -1,1 +1,1 @@
-NeTEx XML Schema Wiki   [Home] 
+NeTEx XML Schema Wiki.    [[Home]]
