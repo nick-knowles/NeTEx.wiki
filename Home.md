@@ -13,7 +13,7 @@ NeTEx is one of the data standards mandated by the European Commission under the
     * [[Referencing NeTEx Schema in documents| ReferencingNeTExSchema]] 
     * [[Backwards compatibility| BackwardsCompatibility]] 
  * Schema Resources
-   * [[Netex Tools and Software | NeTExSoftware]]
+   * [[NeTEx Tools and Software | NeTExSoftware]]
    * [[National Profiles | NationalProfiles]]
    * [[XmlEditors | |XmlEditors]]
  * NeTEx framework
@@ -22,4 +22,5 @@ NeTEx is one of the data standards mandated by the European Commission under the
     * [[Element references |ObjectVersionRef]]
 *** 
 ## More
-    * [[National Access Points |NationalAccessPoints]]
+
+    * [[National Access Points| NationalAccessPoints]]
