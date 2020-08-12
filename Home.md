@@ -13,4 +13,5 @@ NeTEx is one of the data standards mandated by the European Commission under the
     * [[Referencing NeTEx Schema in documents| ReferencingNeTExSchema]] 
  * Schema Resources
    * [[Netex Tools and Software | NeTExSoftware]]
+   * [[National Profiles | NationalProfiles]]
 ***
