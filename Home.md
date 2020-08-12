@@ -1,5 +1,7 @@
-# Welcome to the NeTEx wiki!
+# Welcome to the NeTEx XML Schema  wiki!
+This Wiki provides advice and information about the NeTEx XML Schema for Public Transport data.
 
+[NeTEx (Network Exchange)](http://netex-cen.eu/) is a [CEN](https://www.cen.eu/Pages/default.aspx) standard for the exchange of Public Transport Information. It is part of the  [Transmodel](http://www.transmodel-cen.eu/) ecology of transport standards
 ***
 
 Releases
