@@ -1,4 +1,4 @@
-An ecology of tools that use NeTExXML  is being developed,  with both both  open source and commercial products 
+An ecology of tools that use NeTEx XML  is being developed,  with both both  open source and commercial products 
 
 [THIS NEEDs EXPANDING - there is a lot out there!]
 
@@ -10,8 +10,10 @@ An ecology of tools that use NeTExXML  is being developed,  with both both  open
 ### Open source
  * [Choutte](http://www.chouette.mobi/en) An open source Stop and Timetable data management package.
 ###  Commercial
-  Most leading European Software providers   (MDV, HaCOn, Trapeze, Init, PTV, Itoworld, etc) are adding a capability to produce  NeTEx Files in order to support the EC ITS directive for [[National Access Points| NationalAccessPoint[.
- 
+  Most leading European Software providers   (MDV, HaCon, Trapeze, Hogia, Init, PTV, Itoworld, etc) are adding a capability to produce  NeTEx Files in order to support the EC ITS directive for [[National Access Points| NationalAccessPoint]].
+ * [Mentz Diva](https://www.mentz.net/en/solutions/efa/data-integration/#funktionen_tab2)
+ * [Trapeze](https://trapezegroup.co.uk/passenger-information/)
+ * [Hogia](https://www.hogia.com/solutions/public-transport/cost-control)
 
 ***
 
@@ -35,6 +37,8 @@ A number of National profiles have been defined for Eropean countries
   * ch [Swiss profile](https://transportdatamanagement.ch/en/standards/)
   * de [German Profile](https://www.vdv.de/oepnv-datenmodell.en.aspx)
      * [VDV462] (https://www.vdv.de/vdv-462-netex-recommendation-v00-22-english.pdfx)
+  * dk [Denmark: Nordic Profile](https://enturas.atlassian.net/wiki/spaces/PUBLIC/pages/728891481/Nordic+NeTEx+Profile) 
+  * fi [Finland: Nordic Profile](https://enturas.atlassian.net/wiki/spaces/PUBLIC/pages/728891481/Nordic+NeTEx+Profile) 
   * fr [FrenchProfile](http://www.normes-donnees-tc.org/format-dechange/donnees-theoriques/netex/
      * [Common Profile specification](http://www.normes-donnees-tc.org/wp-content/uploads/2019/11/NF_Profil-NeTEx-%C3%A9l%C3%A9ments-communsF-v2.1.pdff)
      * [Stop Profile specification](http://www.normes-donnees-tc.org/wp-content/uploads/2014/05/NF_Profil_NeTEx_pour_les_arrets-_F-_-_v2.pdf)
@@ -46,7 +50,8 @@ A number of National profiles have been defined for Eropean countries
   * nl [Netherlands profile](https://bison.dova.nu/standaarden/nederlands-netex-profiel)
      * [Profile specification](https://bison.dova.nu/sites/default/files/tmi9_netex_nl_profiel_v9.1.0.1_release.pdf)
      * [Bison Fares](https://bison.dova.nu/sites/default/files/bison_prijzen_producten_en_tarieven_v8.1.3.0_release.pdf)
-  * se,no,dk,fi [Nordic Profile](https://enturas.atlassian.net/wiki/spaces/PUBLIC/pages/728891481/Nordic+NeTEx+Profile) 
+  * no [Norway: Nordic Profile](https://enturas.atlassian.net/wiki/spaces/PUBLIC/pages/728891481/Nordic+NeTEx+Profile) 
+  * se [Sweden: Nordic Profile](https://enturas.atlassian.net/wiki/spaces/PUBLIC/pages/728891481/Nordic+NeTEx+Profile) 
   * uk [UK Profile (FareExchange](http://netex.uk/farexchange/)
      * [Introduction](http://netex.uk/farexchange/doc/uk_profile/DfT-NeTEx-1-Fares-Intro-2019.06.17-v0.09.pdf)
      * [Stops and Timetables](http://netex.uk/farexchange/doc/uk_profile/DfT-NeTEx-2-Base_Spec-2019.06.30-v0.14.pdf)
@@ -56,7 +61,7 @@ A number of National profiles have been defined for Eropean countries
 ### Open Source
   * [Hastus to NeTEx conversion ](https://github.com/skinkie/hastus)
   * GTFS to NeTEx converter  [ADD Here ]
-### Commercial=  
+### Commercial  
 
 ***
 ## Analysis - tools to process
