@@ -1,12 +1,15 @@
-Packages
-  The NeTex XML schema is modularised into small W3C .xsd files, each corresponding to a package in the NeTEx UML design Model.
-  A directory structure   organises the packages in folders  according  to the design model parts.
+The NeTEx XML schema is modularised into small W3C .xsd files, each corresponding to a package in the NeTEx UML design model.
+A directory structure organises the packages in folders  according  to the design model parts.
 
-For each NeTExXML  release  the top level directory contains 
+A modular schema allows the selective use of just the required elements and isolates any changes to just the affected components. However, it means that  teh semantics are distributed over many files. in order to browse and edit a the schema , the use of an XML editor such as XmlSpy or Oxygen is strongly recommended.
+
+## Folders
+
+For each NeTEx-XML  release  the top level directory contains:
 
 	\schema\1.00\ReadMe.md    [LIST of changes]
-	\schema\1.00\netex-spp    [ XML SPY PROJECT]
-	\schema\1.00\netex-xpr    [ Oxygen Project PROJECT]
+	\schema\1.00\netex-spp    [Altova XmlSpy PROJECT]
+	\schema\1.00\netex-xpr    [Oxygen PROJECT]
 	
 	\schema\1.00\xsd                [XML schemas]
 
