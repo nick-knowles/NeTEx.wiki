@@ -1,6 +1,6 @@
 Packages
-  The NeTex schema is modularised into small W3C .xsd files, each corresponding to a package in the NeTEx design Model.
-  The   Directory Structure  uses folders to organise the packages according  to the design model parts.
+  The NeTex XML schema is modularised into small W3C .xsd files, each corresponding to a package in the NeTEx UML design Model.
+  A directory structure   organises the packages in folders  according  to the design model parts.
 
 For each NeTExXML  release  the top level directory contains 
 
