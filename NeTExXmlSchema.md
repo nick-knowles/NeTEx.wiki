@@ -1,4 +1,3 @@
-# NeTEx XML Schema 
 NeTEx is provided as a [W3C XML schema](https://www.w3.org/standards/xml/schema), defined with .xsd files. The schema can be used both to validate NeTEx conformant XML documents and to automatically build bindings to [[software tools that use NeTEx data. |NeTExSoftware]]. 
 
 * The NeTex schema is modularised into small W3C .xsd files, each corresponding to a package in the NeTEx UML design Model.
