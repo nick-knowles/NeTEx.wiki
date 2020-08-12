@@ -22,5 +22,4 @@ NeTEx is one of the data standards mandated by the European Commission under the
     * [[Element references |ObjectVersionRef]]
 *** 
 ## More
-
-    * [[National Access Points | NationalAccessPoints]]
+  * [[National Access Points | NationalAccessPoint]]
