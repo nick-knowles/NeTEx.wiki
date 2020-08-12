@@ -6,42 +6,38 @@ An ecology of tools that use NeTEx XML  is being developed,  with both both  ope
 
 ***
 
-## Data editors 
-### Open source
+### Data editors 
+#### Open source
  * [Choutte](http://www.chouette.mobi/en) An open source Stop and Timetable data management package.
-###  Commercial
+####  Commercial
   Most leading European Software providers   (MDV, HaCon, Trapeze, Hogia, Init, PTV, Itoworld, etc) are adding a capability to produce  NeTEx Files in order to support the EC ITS directive for [[National Access Points| NationalAccessPoint]].
  * [Mentz Diva](https://www.mentz.net/en/solutions/efa/data-integration/#funktionen_tab2)
  * [Trapeze](https://trapezegroup.co.uk/passenger-information/)
  * [Hogia](https://www.hogia.com/solutions/public-transport/cost-control)
-
 ***
-
-## Validators - A validator checks the contents of a documet are well formed, complete and coherent.
-### General
+### Validators - A validator checks the contents of a documet are well formed, complete and coherent.
+#### General
  * Any normal XML validator  (e.g. Xerxes) can be used to validate a NeTEx document against the NeTEx Schema. This will check data types, tags and tag order,  and referential integrity.
-### Specific
+#### Specific
  * Additional validators can apply  more specific semantic rules on the use of content.
 [ADD HERE]
-
 ***
-
-## Bindings - A Binding provides a ready made interface for a specific programming language
+### Bindings - A Binding provides a ready made interface for a specific programming language
   * ENtur Java Bindings](https://github.com/entur/netex-java-model) 
   * [ADD MORE - C#]
 
 ***
 
-##  Profiles  - A profile specifies how NeTEx should be used for a specific purpose with a specific data set.
+###  Profiles  - A profile specifies how NeTEx should be used for a specific purpose with a specific data set.
   * [[National Profiles | NationalProfiles]]
 
 ***
-## Converters: a Converter translates data from one format to  another.
-### Open Source
+### Converters: a Converter translates data from one format to  another.
+#### Open Source
   * [Hastus to NeTEx conversion ](https://github.com/skinkie/hastus)
   * GTFS to NeTEx converter  [ADD Here ]
-### Commercial  
+#### Commercial  
 
 ***
-## Analysis - tools to process
+#### Analysis - tools to process and analyse data.
    [TO ADD]
