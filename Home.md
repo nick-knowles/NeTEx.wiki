@@ -1,14 +1,16 @@
-# Welcome to the NeTEx XML Schema  wiki!
+## Welcome to the NeTEx XML Schema  wiki!
 This Wiki provides advice and information about the NeTEx XML Schema for Public Transport data.
 
 [NeTEx (Network Exchange)](http://netex-cen.eu/) is a [CEN](https://www.cen.eu/Pages/default.aspx) standard for the exchange of Public Transport Information. It is part of the  [Transmodel](http://www.transmodel-cen.eu/) ecology of transport standards.
 
 NeTEx is one of the data standards mandated by the European Commission under the [ITS directive](https://ec.europa.eu/transport/themes/its/road/action_plan_en).
-***
- 
-##Index
+*** 
+## Index
  * Schema Basics
-    * [[NeTExXmlSchema]]
-    * [[NetexReleaseVersions]]
-    * [[ReferencingNeTExSchema]]
+    * [[NeTEx XML Schema  | NeTExXmlSchema]]
+    * [[NeTEx Xsd structure | NeTExDirectoryStructure]]
+    * [[NeTEx Release Versions | NetexReleaseVersions]]
+    * [[Referencing NeTEx Schema in documents| ReferencingNeTExSchema]] 
+ * Schema Resources
+   * [[Netex Tools and Software | NeTExSoftware]]
 ***
