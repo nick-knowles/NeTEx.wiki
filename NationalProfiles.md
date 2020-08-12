@@ -10,7 +10,7 @@ A number of National and international  profiles have already been defined for d
   * __de__ : [German Profile](https://www.vdv.de/oepnv-datenmodell.en.aspx).
      * [VDV462](https://www.vdv.de/vdv-462-netex-recommendation-v00-22-english.pdfx).
   * __dk__ : [Denmark - Nordic Profile](https://enturas.atlassian.net/wiki/spaces/PUBLIC/pages/728891481/Nordic+NeTEx+Profile).
-  * __eu__ : [Europe - Passenger Information Profile (Timetables)].
+  * __eu__ : Europe - Passenger Information Profile (Timetables).
   * __fi__ : [Finland - Nordic Profile](https://enturas.atlassian.net/wiki/spaces/PUBLIC/pages/728891481/Nordic+NeTEx+Profile) .
   * __fr__ : [FrenchProfile](http://www.normes-donnees-tc.org/format-dechange/donnees-theoriques/netex/).
      * [Common Profile specification](http://www.normes-donnees-tc.org/wp-content/uploads/2019/11/NF_Profil-NeTEx-%C3%A9l%C3%A9ments-communsF-v2.1.pdff).
