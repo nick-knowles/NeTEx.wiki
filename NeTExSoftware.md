@@ -32,30 +32,9 @@ An ecology of tools that use NeTEx XML  is being developed,  with both both  ope
 
 ***
 
-## Profiles - A profile specifies how NeTEx should be used for a specific purpose with a specific data set.
-A number of National profiles have been defined for Eropean countries
-  * ch [Swiss profile](https://transportdatamanagement.ch/en/standards/)
-  * de [German Profile](https://www.vdv.de/oepnv-datenmodell.en.aspx)
-     * [VDV462] (https://www.vdv.de/vdv-462-netex-recommendation-v00-22-english.pdfx)
-  * dk [Denmark: Nordic Profile](https://enturas.atlassian.net/wiki/spaces/PUBLIC/pages/728891481/Nordic+NeTEx+Profile) 
-  * fi [Finland: Nordic Profile](https://enturas.atlassian.net/wiki/spaces/PUBLIC/pages/728891481/Nordic+NeTEx+Profile) 
-  * fr [FrenchProfile](http://www.normes-donnees-tc.org/format-dechange/donnees-theoriques/netex/
-     * [Common Profile specification](http://www.normes-donnees-tc.org/wp-content/uploads/2019/11/NF_Profil-NeTEx-%C3%A9l%C3%A9ments-communsF-v2.1.pdff)
-     * [Stop Profile specification](http://www.normes-donnees-tc.org/wp-content/uploads/2014/05/NF_Profil_NeTEx_pour_les_arrets-_F-_-_v2.pdf)
-     * [Network Profile specification](http://www.normes-donnees-tc.org/wp-content/uploads/2019/11/NF_Profil-NeTEx-pour-les-R%C3%A9seauxF-v2.1.pdf)
-     * [Timetable Profile specification](http://www.normes-donnees-tc.org/wp-content/uploads/2019/11/NF_Profil-NeTEx-pour-les-HorairesF-v2.1.pdf)
-  * ie [Irish Profile](http://netex.ie/)
-     * [Profile Elements](http://netex.uk/netexie/doc/EIRE_NP/NTA-NeTEx-1-Spec-2020.08.12-v0.22.pdf)
-     * [Profile Data Mappings](http://netex.uk/netexie/doc/EIRE_NP/NTA-NeTEx-2-Mappings-2020.08.06-v0.22.pdf)
-  * nl [Netherlands profile](https://bison.dova.nu/standaarden/nederlands-netex-profiel)
-     * [Profile specification](https://bison.dova.nu/sites/default/files/tmi9_netex_nl_profiel_v9.1.0.1_release.pdf)
-     * [Bison Fares](https://bison.dova.nu/sites/default/files/bison_prijzen_producten_en_tarieven_v8.1.3.0_release.pdf)
-  * no [Norway: Nordic Profile](https://enturas.atlassian.net/wiki/spaces/PUBLIC/pages/728891481/Nordic+NeTEx+Profile) 
-  * se [Sweden: Nordic Profile](https://enturas.atlassian.net/wiki/spaces/PUBLIC/pages/728891481/Nordic+NeTEx+Profile) 
-  * uk [UK Profile (FareExchange](http://netex.uk/farexchange/)
-     * [Introduction](http://netex.uk/farexchange/doc/uk_profile/DfT-NeTEx-1-Fares-Intro-2019.06.17-v0.09.pdf)
-     * [Stops and Timetables](http://netex.uk/farexchange/doc/uk_profile/DfT-NeTEx-2-Base_Spec-2019.06.30-v0.14.pdf)
-     * [Fares](http://netex.uk/farexchange/doc/uk_profile/DfT-NeTEx-3-Fares_Spec-2019.06.17-v0.17.pdf)
+##  Profiles  - A profile specifies how NeTEx should be used for a specific purpose with a specific data set.
+  * [[National Profiles | NationalProfiles]]
+
 ***
 ## Converters: a Converter translates data from one format top another
 ### Open Source
