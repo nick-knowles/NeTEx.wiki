@@ -17,7 +17,7 @@ An ecology of tools that use NeTEx XML  is being developed,  with both both  ope
 
 ***
 
-## Validators - A validator checks teh contents of a documet are well formed, complete and coherent.
+## Validators - A validator checks the contents of a documet are well formed, complete and coherent.
 ### General
  * Any normal XML validator  (e.g. Xerxes) can be used to validate a NeTEx document against the NeTEx Schema. This will check data types, tags and tag order,  and referential integrity.
 ### Specific
@@ -36,7 +36,7 @@ An ecology of tools that use NeTEx XML  is being developed,  with both both  ope
   * [[National Profiles | NationalProfiles]]
 
 ***
-## Converters: a Converter translates data from one format top another
+## Converters: a Converter translates data from one format to  another.
 ### Open Source
   * [Hastus to NeTEx conversion ](https://github.com/skinkie/hastus)
   * GTFS to NeTEx converter  [ADD Here ]
