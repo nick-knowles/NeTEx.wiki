@@ -9,11 +9,17 @@ An ecology of tools that use NeTEx XML  is being developed,  with both both  ope
 ### Data editors 
 #### Open source
  * [Choutte](http://www.chouette.mobi/en) An open source Stop and Timetable data management package.
+ * [Blicksem](https://plannerstack-docs.readthedocs.io/en/latest/bliksem/schedules/)
 ####  Commercial
   Most leading European Software providers   (MDV, HaCon, Trapeze, Hogia, Init, PTV, Itoworld, etc) are adding a capability to produce  NeTEx Files in order to support the EC ITS directive for [[National Access Points| NationalAccessPoint]].
+
+For example (in alphabetical order).
+ * [Hogia](https://www.hogia.com/solutions/public-transport/cost-control)
+ * [Ito World](https://www.itoworld.com/ito-transit-hub/)
+ * [IVU Cloud](https://www.ivu.com/news/news/article/delfi-successfully-migrates-to-ivucloud.html)
  * [Mentz Diva](https://www.mentz.net/en/solutions/efa/data-integration/#funktionen_tab2)
  * [Trapeze](https://trapezegroup.co.uk/passenger-information/)
- * [Hogia](https://www.hogia.com/solutions/public-transport/cost-control)
+
 ***
 ### Validators - A validator checks the contents of a documet are well formed, complete and coherent.
 #### General
@@ -37,6 +43,10 @@ An ecology of tools that use NeTEx XML  is being developed,  with both both  ope
   * [Hastus to NeTEx conversion ](https://github.com/skinkie/hastus)
   * GTFS to NeTEx converter  [ADD Here ]
 #### Commercial  
+
+***
+### Journey Planning Engines: Able to use NeTEx format dat source as input
+  * [OpenMove](https://www.openmove.com/technology/trip-planning/)
 
 ***
 #### Analysis - tools to process and analyse data.
