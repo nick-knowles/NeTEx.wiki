@@ -6,7 +6,7 @@ Such tools typically have two main uses:
  * To populate XML document according to a given  XML schema and to validate them.
     * XML instance documents fiel names end in _.xml_.  For example; _myStops.xml_.
 
-XML editors are valuable in particular when creating and using schemas for large data models (such as NeTEx) that need to be modularised carefully for flexiblility and to achieve  maximum reuse.  To work with such schemas a set  of documents typically needs to be assembled and interpreted as a whole.  
+XML editors are valuable in particular when creating and using schemas for large data models (such as NeTEx) that need to be modularised carefully for flexiblility and to achieve  maximum reuse.  To work with such schemas a set  of documents typically needs to be assembled and interpreted as a whole. We strongly recommend the use of such a tool to  browse or use the XML schema. 
 
 ## Some XML Editors
 Many  XML editors are available including commercial products such as XmlSpy and Oxygen and open source products - see
