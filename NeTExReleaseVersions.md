@@ -1,4 +1,4 @@
-Historically, NeTEx has used an informal  point release system, with major releases indicated by a major number (e.g. v1.0) and interim releases indicated by subnumber e.g. v1.12. A major release has accompanied each CEN veresion of the specification. Interim releases are mostly small, backwards compatible fixes.  The release number is used in the directory structure so that it is possible to host multiple versions on the same  computer at the same time. 
+Historically, NeTEx has used an informal  point release system, with major releases indicated by a major number (e.g. v1.0) and interim releases indicated by subnumber e.g. v1.12. A major release has accompanied each CEN version of the specification. Interim releases are mostly small, backwards compatible fixes.  The release number is used in the directory structure so that it is possible to host multiple versions on the same  computer at the same time. 
 
 
 There is thus a separate set of subdirectories for each release
@@ -10,7 +10,7 @@ There is thus a separate set of subdirectories for each release
  	\GitHub\NeTEx\schema\1.00\...     August 2018 Version 1
 
 ## Semantic versioning
-From September 2020 the  NeTEx schema will follow the more  formal [Semantic Versioning model](https://semver.org/), summarised as follows.
+From September 2020 the  NeTEx schema will follow the more  formal [Semantic Versioning model](https://semver.org/), for version numbers  summarised as follows.
 
 Given a version number MAJOR.MINOR.PATCH, increment the:
 
