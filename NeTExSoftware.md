@@ -8,7 +8,7 @@ An ecology of tools that use NeTEx XML  is being developed,  with both both  ope
 
 ### Data editors & Data management tools : provide a means of creating, updating, storing and exchanging transport data.
 #### Open source
- * [Choutte](http://www.chouette.mobi/en) An open source Stop and Timetable data management package.
+ * [Choutte](http://www.chouette.mobi/en) An open source Stop and Timetable data management package. On [Github](https://github.com/afimb/chouette).
  * [Blicksem](https://plannerstack-docs.readthedocs.io/en/latest/bliksem/schedules/)
 ####  Commercial
   Most leading European Software providers   (MDV, HaCon, Trapeze, Hogia, Init, PTV, Itoworld, etc) have already added or are adding a capability to produce  NeTEx Files in order to support the EC ITS directive for [[National Access Points| NationalAccessPoint]].
@@ -41,7 +41,8 @@ For example (in alphabetical order).
 ### Converters: a Converter translates data from one format to  another.
 #### Open Source
   * [Hastus to NeTEx conversion ](https://github.com/skinkie/hastus)
-  * GTFS to NeTEx converter  [Several under development ADD Here ]
+  * GTFS to NeTEx converter  [Choutte](https://github.com/afimb/chouette).
+  * NeTEx to GTFS converter  [Choutte](https://github.com/afimb/chouette).
 #### Commercial  
 
 ***
