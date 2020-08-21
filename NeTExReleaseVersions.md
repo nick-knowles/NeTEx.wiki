@@ -14,7 +14,19 @@ From September 2020 the  NeTEx schema will follow the more  formal [Semantic Ver
 
 Given a version number MAJOR.MINOR.PATCH, increment the:
 
- * MAJOR version when you make incompatible API changes, (And also to accompany new versions of the  CEN Specification).
+ * MAJOR version when you make incompatible API changes, (Typically accompanied by new versions of the  CEN Specification).
  * MINOR version when you add functionality in a  [[Backwards Compatibile| BackwardsCompatibility   ]]  manner,  
  * PATCH version when you make backwards compatible bug fixes.
+
+## Applying Semantic versioning to NeTEx modules
+
+The NeTEx schema is modular, so changes say to  a fares package will not affect a timetable package and vice-versa. Thus, even if there is a change requiring a MAJOR increment overall , it may not affect the backwards compatibility of most applications. For example if a MAJOR change is made in a fares package,   timetable documents are unaffected. To give a broad indication of this impact,  version numbers are also given for  the major submodels of NeTEx that may be incremented independently :  **Network**, ** Timetable**, and    **Fares**.   
+
+For example, if the packages are all originally at the same level
  
+	NeTEx 2.2.4     (Network 2.1.2, Timetable 2.2.4,   Fares 2.2.1)
+
+And just the Fares package has a MAJOR change, only the Overall version and the Fare version need to increment, 
+ 
+	NeTEx 3.1.1     (Network 2.1.2, Timetable 2.2.4,   Fares 3.1.1)
+           
