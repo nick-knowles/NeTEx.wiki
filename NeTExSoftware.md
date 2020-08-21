@@ -6,7 +6,7 @@ An ecology of tools that use NeTEx XML  is being developed,  with both both  ope
 
 ***
 
-### Data editors 
+### Data editors & Data management tools : provide a means of creating, updating, storing and exchanging transport data.
 #### Open source
  * [Choutte](http://www.chouette.mobi/en) An open source Stop and Timetable data management package.
  * [Blicksem](https://plannerstack-docs.readthedocs.io/en/latest/bliksem/schedules/)
