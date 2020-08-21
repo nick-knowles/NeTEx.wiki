@@ -11,14 +11,15 @@ An ecology of tools that use NeTEx XML  is being developed,  with both both  ope
  * [Choutte](http://www.chouette.mobi/en) An open source Stop and Timetable data management package. On [Github](https://github.com/afimb/chouette).
  * [Blicksem](https://plannerstack-docs.readthedocs.io/en/latest/bliksem/schedules/)
 ####  Commercial
-  Most leading European Software providers   (MDV, HaCon, Trapeze, Hogia, Init, PTV, Itoworld, etc) have already added or are adding a capability to produce  NeTEx Files in order to support the EC ITS directive for [[National Access Points| NationalAccessPoint]].
+  Most leading European Software providers of Public Transport data management software  (MDV,   Trapeze, Hogia, Init, PTV, Itoworld, etc) have already added or are adding a capability to produce  NeTEx Files in order to support the EC ITS directive for [[National Access Points| NationalAccessPoint]].
 
 For example (in alphabetical order).
- * [Hogia](https://www.hogia.com/solutions/public-transport/cost-control)
- * [Ito World](https://www.itoworld.com/ito-transit-hub/)
- * [IVU Cloud](https://www.ivu.com/news/news/article/delfi-successfully-migrates-to-ivucloud.html)
- * [Mentz Diva](https://www.mentz.net/en/solutions/efa/data-integration/#funktionen_tab2)
- * [Trapeze](https://trapezegroup.co.uk/passenger-information/)
+ * [Hogia](https://www.hogia.com/solutions/public-transport/cost-control) PT Data integration platform.
+ * [Ito World](https://www.itoworld.com/ito-transit-hub/) PT Data integration platform.
+ 
+ * [IVU pool](https://www.ivu.com/products-and-solutions/ivusuite/service-planning/ivupool.html)) used for the German national NAP (https://www.ivu.com/news/news/article/delfi-successfully-migrates-to-ivucloud.html).
+ * [Mentz Diva](https://www.mentz.net/en/solutions/efa/data-integration/#funktionen_tab2) PT Data integration platform.
+ * [Trapeze](https://trapezegroup.co.uk/passenger-information/) PT Data integration platform.
 
 ***
 ### Validators - A validator checks the contents of a documet are well formed, complete and coherent.
