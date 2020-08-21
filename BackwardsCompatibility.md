@@ -13,8 +13,8 @@ In the context of XML schema the following considerations apply to compatibility
 * Making an optional element mandatory.
 * Making  the definitions of a data type stricter (for example that a name must begin with "'X').
  
-## The following does not break strict compatibility, but changes the semanatics of 
- * adding a default value for an attribute.
+## The following does not break strict compatibility, but changes the semantics of the interpretation..
+ * Adding a default value for an attribute.
 
 ## The following changes do not break backwards compatibility of XML documents (but may require am updated binding)
 * Adding new tags or elements.
