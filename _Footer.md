@@ -1,1 +1,1 @@
-NeTEx XML Schema Wiki . [[Home]]
+ [[NeTEx Wiki Home| Home]].     CEN NeTEx [ GITHUB](https://github.com/NeTEx-CEN/NeTEx)
