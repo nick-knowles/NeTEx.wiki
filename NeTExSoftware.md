@@ -17,7 +17,7 @@ For example (in alphabetical order).
  * [Hogia](https://www.hogia.com/solutions/public-transport/cost-control) PT Data integration platform.
  * [Ito World](https://www.itoworld.com/ito-transit-hub/) PT Data integration platform.
  
- * [IVU pool](https://www.ivu.com/products-and-solutions/ivusuite/service-planning/ivupool.html)) used for the German national NAP (https://www.ivu.com/news/news/article/delfi-successfully-migrates-to-ivucloud.html).
+ * [IVU pool](https://www.ivu.com/products-and-solutions/ivusuite/service-planning/ivupool.html)) used for the [German national NAP](https://www.ivu.com/news/news/article/delfi-successfully-migrates-to-ivucloud.html).
  * [Mentz Diva](https://www.mentz.net/en/solutions/efa/data-integration/#funktionen_tab2) PT Data integration platform.
  * [Trapeze](https://trapezegroup.co.uk/passenger-information/) PT Data integration platform.
 
