@@ -1,6 +1,6 @@
 A __NeTEx profile__ specifies how NeTEx should be used for a specific purpose with a specific data set.
 
-Profiles are  needed for two main reasons:
+Profiles are  needed for three main reasons:
   * NeTEx is a large general-purpose standard that can be used for many different use cases; a profile selects just the __subset of elements__ needed for a particular business requirement,  simplifying the task of implementation.
   * NETEx allows for different workflows between data users,  with different __partitioning of data sets__ between files (e.g.  should there be a separate timetable document per operator, per network, per line, etc?).  The profile sets out the desired aggregations, again simplifying implementation and   validation.
   * NeTEx is intended to support the distributed, peer-to-peer exchange of data between many different organisations in many different countries. Typically many different coding systems will be in use in such a context. A profile clarifies which __systems of identifiers__ are being used  are being used.
