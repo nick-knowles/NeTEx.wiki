@@ -29,7 +29,7 @@ For example (in alphabetical order).
 [ADD HERE]
 ***
 ### Bindings - A Binding provides a ready made interface for a specific programming language
-  * ENtur Java Bindings](https://github.com/entur/netex-java-model) 
+  * [ENtur Java Bindings](https://github.com/entur/netex-java-model) 
   * [ADD MORE - C#]  
 
 ***
@@ -48,6 +48,7 @@ For example (in alphabetical order).
 ***
 ### Journey Planning Engines: Able to use NeTEx format data source as input
   * [OpenMove](https://www.openmove.com/technology/trip-planning/)
+  * [OpenTripPlanner](http://docs.opentripplanner.org/en/latest/Deployments/)
 
 ***
 #### Analysis - tools to process and analyse data.
