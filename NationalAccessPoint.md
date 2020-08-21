@@ -6,6 +6,6 @@ A __National Access Point__ (NAP) is a central internet resource from which  tra
 
  * A NAP will hold metadata about the available data and feeds  so as to be able to support search and discovery processes. 
 
-European Member states are required to have a NAP for specifed types of data by 2020.
+European Member states are [required  by the EC to have a NAP](https://ec.europa.eu/transport/themes/its/road/action_plan/nap_en) for specified types of data by 2020.
 
  * A number of standard formats and APIS,  such as [NeTEx](http://netex-cen.eu/), [DatexII](https://datex2.eu/), [SIRI](http://www.transmodel-cen.eu/standards/siri/) are mandated.
