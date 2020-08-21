@@ -24,6 +24,7 @@ For example (in alphabetical order).
 ### Validators - A validator checks the contents of a documet are well formed, complete and coherent.
 #### General
  * Any normal XML validator  (e.g. Xerxes) can be used to validate a NeTEx document against the NeTEx Schema. This will check data types, tags and tag order,  and referential integrity.
+ * All [[XML Editing tools |XmlEditors]] include a validator to check the content of documents against a schema.
 #### Specific
  * Additional validators can apply  more specific semantic rules on the use of content.
 [ADD HERE]
