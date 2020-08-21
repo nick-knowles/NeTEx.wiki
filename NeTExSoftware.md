@@ -2,7 +2,7 @@ An ecology of tools that use NeTEx XML  is being developed,  with both both  ope
 
 [THIS NEEDs EXPANDING - there is a lot out there!]
 
- * [Entur](https://en-tur.no/)   has developed a set of open source tools available on GitHub (https://github.com/entur) that manage and use public transport data for all modes for all of Norwa, including journey planning applications.
+ * [Entur](https://en-tur.no/)   has developed a set of open source tools available on GitHub (https://github.com/entur) that manage and use public transport data for all modes for all of Norway, including journey planning applications.
 
 ***
 
@@ -11,7 +11,7 @@ An ecology of tools that use NeTEx XML  is being developed,  with both both  ope
  * [Choutte](http://www.chouette.mobi/en) An open source Stop and Timetable data management package.
  * [Blicksem](https://plannerstack-docs.readthedocs.io/en/latest/bliksem/schedules/)
 ####  Commercial
-  Most leading European Software providers   (MDV, HaCon, Trapeze, Hogia, Init, PTV, Itoworld, etc) are adding a capability to produce  NeTEx Files in order to support the EC ITS directive for [[National Access Points| NationalAccessPoint]].
+  Most leading European Software providers   (MDV, HaCon, Trapeze, Hogia, Init, PTV, Itoworld, etc) have already added or are adding a capability to produce  NeTEx Files in order to support the EC ITS directive for [[National Access Points| NationalAccessPoint]].
 
 For example (in alphabetical order).
  * [Hogia](https://www.hogia.com/solutions/public-transport/cost-control)
@@ -30,7 +30,7 @@ For example (in alphabetical order).
 ***
 ### Bindings - A Binding provides a ready made interface for a specific programming language
   * ENtur Java Bindings](https://github.com/entur/netex-java-model) 
-  * [ADD MORE - C#]
+  * [ADD MORE - C#]  
 
 ***
 
@@ -41,11 +41,11 @@ For example (in alphabetical order).
 ### Converters: a Converter translates data from one format to  another.
 #### Open Source
   * [Hastus to NeTEx conversion ](https://github.com/skinkie/hastus)
-  * GTFS to NeTEx converter  [ADD Here ]
+  * GTFS to NeTEx converter  [Several under development ADD Here ]
 #### Commercial  
 
 ***
-### Journey Planning Engines: Able to use NeTEx format dat source as input
+### Journey Planning Engines: Able to use NeTEx format data source as input
   * [OpenMove](https://www.openmove.com/technology/trip-planning/)
 
 ***
