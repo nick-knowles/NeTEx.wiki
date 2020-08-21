@@ -15,6 +15,6 @@ From September 2020 the  NeTEx schema will follow the more  formal [Semantic Ver
 Given a version number MAJOR.MINOR.PATCH, increment the:
 
  * MAJOR version when you make incompatible API changes, (And also to accompany new versions of the  CEN Specification).
- * MINOR version when you add functionality in a  [[BackwardsCompatibility| Backwards compatibility   ]]  manner,  
+ * MINOR version when you add functionality in a  [[Backwards Compatibile| BackwardsCompatibility   ]]  manner,  
  * PATCH version when you make backwards compatible bug fixes.
  
