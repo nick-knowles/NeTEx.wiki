@@ -26,7 +26,7 @@ In the context of XML schema the following considerations apply to compatibility
 * Making a mandatory element optional (unless this introduces ambiguity with succeeding elements)
 * Replacing a choice with an element whose substitution group covers all the choice elements. 
 
-# Deprecatied changes
+# Deprecated changes
 
 Certain changes that break strict compatibility, for example, correcting the spelling of an enumeration or dropping an element or attribute,   can be  done in a Backwards compatible way by retaining the old element or value with a "deprecated" status.  The depreceated value may be dropped after a while at an appropriate Major release. 
 
