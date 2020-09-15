@@ -9,7 +9,6 @@ Frames may indicate other frames as prerequisites. A number of different dfeualt
 
 Here's an example of a simple  [[SERVICE FRAME]] containing a [[LINE]]  and two [[SCHEDULED STOP POINTS]].
 ```
-{
    <ServiceFrame version="1.0" id="epd:UK:myb:ServiceFrame_UK_PI_NETWORK:Line_3:myb" 
  			dataSourceRef="myb:Mybus" responsibilitySetRef="myb:tariffs">
  		<Name>Netwrok elements for Mybus Line 3</Name>
@@ -53,7 +52,6 @@ Here's an example of a simple  [[SERVICE FRAME]] containing a [[LINE]]  and two 
 			</ScheduledStopPoint> 
 		</scheduledStopPoints>
 	</ServiceFrame>
-}
 ```
  
 ***
@@ -65,5 +63,8 @@ __A set of VERSIONS referring to a same DATA SOURCE and belonging to the same TY
 ***
 ## Further points
 
-* Frames of any type can be in any order within a [[NeTEx XML document]] 
-* Place default values on the farme rather than repeating them on each element 
+* Frames of any type can be in any order within a [[NeTEx XML document]].
+* There may be more then one instance of a given type of frame.
+
+## Tips & Hints
+* Place default values on the frame rather than repeating them on each element 
