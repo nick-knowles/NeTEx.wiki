@@ -1,6 +1,6 @@
-A NeTEx XML document is a computer file containing XML data that conforms to the NeTEx schema.  It must contain a  root __**PublicationDelivery**__ element that that indicates the schema and the version to which the document belongs. The document can then [[be validated | Document Validation]]   agains the schema to check that it is correct, that is to say, [[well-formed XML | Well-formed XML]]  that also satisfies the key and [[Referential integrity constraints|Referential integrity constraint]] specified by the schema.
+A NeTEx XML document is a computer file containing XML data that conforms to the NeTEx schema.  It must contain a  root __**PublicationDelivery**__ element that that indicates the schema and the version to which the document belongs. The document can then [[be validated | XmlDocumentValidation]]   agains the schema to check that it is correct, that is to say, [[well-formed XML | WellFormedXml]]  that [[conforms | XmlSchmaConformance]] to the schema  also satisfies the key and [[Referential integrity constraints|Referential integrity constraint]] specified by the schema.
 
-The  __**PublicationDelivery**__  element contains two sections 
+The  __**PublicationDelivery**__  element contains two sections:
 * **Header** comprising a timestamp and an optional __**PublicationRequest**__ element that indicates the contents of the document.
 * **Payload** comprising  a __**dataObjects**__ tag, within which the "payload" content of the document is given, made up of  data organised within tags from  the NETEx schema in the prescribed order  and format.  In most cases [[VERSION FRAMEs|VersionFrame]] will be used as the top level elements to organise th content into related groups.
 
