@@ -2,7 +2,7 @@ A NeTEx XML document is a computer file containing XML data that conforms to the
 
 The  __**PublicationDelivery**__  element contains two sections 
 * **Header** comprising a timestamp and an optional __**PublicationRequest**__ element that indicates the contents of the document.
-* **Payload** comprising  a __**dataObjects**__ tag, within which the "payload" content of the document is given, made up of  data organised within tags from  the NETEx schema in the prescribed order  and format.  In most cases [[VERSION FRAME]]s will be used as the top level elements to organise th content into related groups.
+* **Payload** comprising  a __**dataObjects**__ tag, within which the "payload" content of the document is given, made up of  data organised within tags from  the NETEx schema in the prescribed order  and format.  In most cases [[VERSION FRAMEs|VersionFrame]] will be used as the top level elements to organise th content into related groups.
 
 ## Example 
 
