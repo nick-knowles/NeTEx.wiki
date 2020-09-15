@@ -19,6 +19,7 @@ The following examples shows a __**PublicationDelivery**__  element with a heade
 	xmlns:core=http://www.govtalk.gov.uk/core
 	xmlns:siri=http://www.siri.org.uk/siri
 	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+		<!--==== HEADER ==== -->
 		<PublicationTimestamp>2001-12-17T09:30:47.0Z</PublicationTimestamp>
 		<ParticipantRef>mysis:SYS001</ParticipantRef>
 		<PublicationRequest version="1.0">
@@ -41,6 +42,7 @@ The following examples shows a __**PublicationDelivery**__  element with a heade
 			</NetworkFrameTopic>
 		</topics>
 		</PublicationRequest>
+		<!--==== PAYLOAD ==== -->
 		<dataObjects>
 			<CompositeFrame version="3.0" id="epd:UK: METR:CompositeFrame_UK_PI_LINE_OFFER:Line-1:mb”
 						reponsibilityetRef="mb:timetable_data"/>
@@ -76,6 +78,7 @@ The following examples shows a __**PublicationDelivery**__  element with a heade
 						<TypeOfFrameRef ref="fxc:UK_PI_NETWORK" versionRef="1.0" />
 						::::: Etc., etc., Specific Frame contents :::::
 					</ServiceFrame>
+
 					<TimetableFrame version="2.4" id="epd:UK:METR:TimetableFrame_UK_PI_TIMETABLE:Line@1:mb”>
 						<TypeOfFrameRef ref="fxc:UK_PI_TIMETABLE" versionRef="1.0" />
 							<prerequisites>
