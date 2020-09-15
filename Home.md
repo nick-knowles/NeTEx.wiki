@@ -7,6 +7,7 @@ NeTEx is one of the data standards mandated by the European Commission under the
 *** 
 ## Index
  * Schema Basics
+    * [[NeTEx XML Documents| NeTEx XML Document]]
     * [[NeTEx XML Schema  | NeTExXmlSchema]]
     * [[NeTEx Xsd structure | NeTExDirectoryStructure]]
     * [[NeTEx Release Versions | NeTExReleaseVersions]]
