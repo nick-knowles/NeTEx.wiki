@@ -69,7 +69,7 @@ Frames may indicate other frames as prerequisites.
 * There may be more then one instance of a given type of frame within a [[COMPOSITE FRAME | CompositeFrame]].
 
 ### Frame defaults
-A number of different default values can be set on the frame to apply to all its content elements unless individually overridden (For example the [[CODESPACE |Codespace]] and the currency to use for financial amounts. Frames may be classified with a [[TYPE OF FRAME | TypeOfFrame]] - this can be useful to indicate the specific [[PROFILE | NextexProfile]] being used. 
+A number of different default values can be set on the frame to apply to all its content elements unless individually overridden (For example the [[CODESPACE |Codespace]] and the currency to use for financial amounts. Frames may be classified with a [[TYPE OF FRAME | TypeOfFrame]] - this can be useful to indicate the specific [[NeTEx PROFILE | NeTExProfile]] being used. 
 
 ## Tips & Hints
 * Place default values on the frame rather than repeating them on each element.
