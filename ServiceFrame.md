@@ -3,8 +3,7 @@ A specific type of [[VERSION FRAME | VersionFrame]] used to group elements that 
 ***
 ## [[Transmodel]] definition 
 
-A set of network service data (and other data logically related to these) to which the same  [[VALIDITY CONDITIONs| ValidityCondition]].has been assigned.
-__
+__A set of network service data (and other data logically related to these) to which the same  [[VALIDITY CONDITIONs| ValidityCondition]].has been assigned.__
 ***
 ## Contents
 ### Line
