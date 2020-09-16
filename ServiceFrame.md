@@ -20,6 +20,11 @@ __
 * [[ROUTE LINKs | RouteLink]].
 * [[ROUTE  | Route]].
 
+### TimingPattern
+* [[TIMING POINTs | TimingPoint]].
+* [[TIMING LINKs | TimingLink]].
+* [[TIMING PATTERNs | TimingPattern]].
+
 ### Service Pattern
 * [[SCHEDULED STOP POINTs | ScheduledStopPoint]].
 * [[SERVICE LINKs | ServiceLink]].
@@ -30,7 +35,3 @@ __
 * [[SITE CONNECTIONs | SiteConnection]].
 * [[CONNECTIONs | Connection]].
 
-### TimingPattern
-* [[TIMING POINTs | TimingPoint]].
-* [[TIMING LINKs | TimingLink]].
-* [[TIMING PATTERNs | TimingPattern]].
