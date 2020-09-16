@@ -6,15 +6,16 @@ This Wiki provides advice and information about the NeTEx XML Schema for Public 
 NeTEx is one of the data standards mandated by the European Commission under the [ITS directive](https://ec.europa.eu/transport/themes/its/road/action_plan_en).
 *** 
 ## Index
- * Schema Basics
+ * XML Schema Basics
     * [[NeTEx XML Documents| NeTEx XML Document]]
     * [[NeTEx XML Schema  | NeTExXmlSchema]]
     * [[NeTex Document Validation |XmlDocumentValidation]] 
        * [[Well-formed XML | WellFormedXML]]
        * [[XML Schema conformance |XmlSchemaConformance]]
+       * [[XML Integrity Rules |XmlIntegrityRules]]
     * [[NeTEx Xsd structure | NeTExDirectoryStructure]]
     * [[NeTEx Release Versions | NeTExReleaseVersions]]
-    * [[Referencing NeTEx Schema in documents| ReferencingNeTExSchema]] 
+    * [[Referencing NeTEx Schema in NeTEx XML documents| ReferencingNeTExSchema]] 
     * [[Backwards compatibility| BackwardsCompatibility]] 
  * Software & Schema Resources
    * [[NeTEx Tools and Software | NeTExSoftware]]
