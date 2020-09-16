@@ -1,8 +1,8 @@
-Within a [[NeTEx XML Document]], NeTEx data is organized within  containers called VERSION FRAMEs.  There are different types of specific VERSION FRAME, each intended as a set of related data elements for a given functional area,  for example, a   [[SERVICE FRAME]] has [[SCHEDULED STOP POINT | STOP]], [[LINE]], [[ROUTE]] and  other data  describing elements making up the transport network;  a [[TIMETABLE FRAME]] has data on the [[SERVICE JOURNEY]]s making up a timetable; and a [[SERVICE CALENDAR FRAME]] contains [[DAY TYPE]]s and other elements defining temporal conditions that apply to other elements.  A [[COMPOSITE FRAME]] can be used to group other frames (but frames cannot be nested otherwise). Within a specific frame, elements of different types (stops, lines, journeys, etc) are each grouped under a specific tag, usually in the plural of the content element, for example , **__scheduledStopPoints__**, for a set of [[SCHEDULED STOP POINT]] elements. A [[GENERAL FRAME]] can contain any element in any order.  
+Within a [[NeTEx XML Document]], NeTEx data is organized within  containers called VERSION FRAMEs.  There are different types of specific VERSION FRAME, each intended as a set of related data elements for a given functional area,  for example, a   [[SERVICE FRAME | ServiceFrame]] has [[SCHEDULED STOP POINT |  | ScheduledStopPoint]], [[LINE | Line]], [[ROUTE | Route]] and  other data  describing elements making up the transport network;  a [[TIMETABLE FRAME  | TimeTableFrame]] has data on the [[SERVICE JOURNEYs |ServiceJourney]] making up a timetable; and a [[SERVICE CALENDAR FRAME | ServiceCalendarFrame]] contains [[DAY TYPEs| DayTypes]] and other elements defining temporal conditions that apply to other elements.  A [[COMPOSITE FRAME | CompositeFrame]] can be used to group other frames (but frames cannot be nested otherwise). Within a specific frame, elements of different types (stops, lines, journeys, etc) are each grouped under a specific tag, usually in the plural of the content element, for example , **__scheduledStopPoints__**, for a set of [[SCHEDULED STOP POINT | ScheduledStopPoint]] elements. A [[GENERAL FRAME | GeneralFrame]] can contain any element in any order.  
 
-The data within a given frame should be consistent and coherent and is all subject to any [[VALIDITY CONDITION]]s that attach to the frame.
+The data within a given frame should be consistent and coherent and is all subject to any [[VALIDITY CONDITIONs | ValidityCondition]] that attach to the frame.
 
-Frames may indicate other frames as prerequisites. A number of different dfeualt values can be set on the frame to apply to all its content elements unless individually overridden (For example the [[CODESPACE]] and the currency to use for financial amounts. Frames may be classified with a [[TYPE OF FRAME]] - this can be useful to indicate the specific [[PROFILE]] being used. 
+
  
 ***
 ## Example 
@@ -63,8 +63,15 @@ __A set of VERSIONS referring to a same DATA SOURCE and belonging to the same TY
 ***
 ## Further points
 
+### Organising Frames
+Frames may indicate other frames as prerequisites. 
+
 * Frames of any type can be in any order within a [[NeTEx XML document]].
-* There may be more then one instance of a given type of frame.
+* There may be more then one instance of a given type of frame within a [[COMPOSITE FRAME | CompositeFrame]].
+
+### Frame defaults
+A number of different default values can be set on the frame to apply to all its content elements unless individually overridden (For example the [[CODESPACE |Codespace]] and the currency to use for financial amounts. Frames may be classified with a [[TYPE OF FRAME | TypeOfFrame]] - this can be useful to indicate the specific [[PROFILE | NextexProfile]] being used. 
 
 ## Tips & Hints
-* Place default values on the frame rather than repeating them on each element 
+* Place default values on the frame rather than repeating them on each element.
+* Specify an overall [[VALIDITY CONDITION | ] - usually a specific [[VALID BETWEEN| ValidBetween]] condition on a [[COMPOSITE FRAME | CompositeFrame]] tto indicate that all  the data in it is subject to the same condition. Note that this overall frame condition should not be confused with any **contentValidityConditions** for the frame - these  declare shared conditions that are used by more than one  specific element in the frame, but do not necessarily apply to all the elements in the frame.
