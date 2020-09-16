@@ -10,7 +10,7 @@ Referential integrity constraints are added in the root document  (For NeTEx  th
 
 
 ## Key constraints
-Each entity in a NeTEx document is a versioned instance, that is,  the combination of its **id** and **version** attributes must be unique within the document .  
+Each entity in a [[NeTEx Xml document | NeTExXmlDocument]] is a versioned instance, that is,  the combination of its **id** and **version** attributes must be unique within the document .  
 A key constraint is specified such that: 
   * Most **[[First class NeTEx entities | DataManagedObject]]** are unique within their XML element class and **version** (e.g. [[LINE| Line]], [[SCHEDULED STOP POINT | ScheduledStopPoint]], 
   * Certain first class NeTEx  Bentities   are unique within their XML element superclass,
@@ -21,7 +21,7 @@ By convention "any" can be used as a version id when no specifc version is inten
 
 ### Examples
 
-Unique ids for  versions of  first class entities [[LINEs | Line] and [[SCHEDULED STOP POINTs |ScheduledStopStopPoint].
+Unique ids for  versions of  first class entities [[LINEs | Line]] and [[SCHEDULED STOP POINTs |ScheduledStopStopPoint]].
 ```
   <Line id="X43A" version="any">  :::: </Line>
   <Line id="X22" version="any">  :::: </Line>
@@ -31,13 +31,19 @@ Unique ids for  versions of  first class entities [[LINEs | Line] and [[SCHEDULE
   <ScheduledStopStopPoint id="C" version="any">  :::: </ScheduledStopStopPoint>
 
 ```
+
+Unique ids for  versions of  a [[SERVICE PATTERN| ServicePattern]] and three child entity instances [[STOP POINTs IN PATTERN |StopPointInPattern ]].
+```
   <ServicePattern id="foo" version="any">
      <StopPointInPattern id="foo" version="any" order="1">   <ScheduledStopStopPointRef  ref="A" version="any"/>  </StopPointInPattern>
      <StopPointInPattern id="foo" version="any" order="2">  <ScheduledStopStopPointRef  ref="B" version="any"/>  </StopPointInPattern>
      <StopPointInPattern id="foo" version="any" order="3>   <ScheduledStopStopPointRef  ref="C" version="any"/>  </StopPointInPattern>
   <ServicePattern>
-
-     <Country id="uk" province-UK-WLS">  :::: </Country >
+```
+Unique ids for  versions of  a [[COUNTRY| Country]] and a [[CODESPACE |Codespace]].
+```
+     <Country id="uk" province-UK-WLS">  :::: </Country>
+     <Codespace id="epip_cs"  ">  :::: </Codespace>
 ```
 
 
@@ -60,7 +66,7 @@ This makes it possible to decide on an individual basis whether references are *
 
 ## Examples
 ### Example -Validated reference
-The following example example shows  a [[SERVICE LINK |  ServiceLink]] that references two different [[stop points| ScheduledStopPoint]]., the two scheduled 
+The following example example shows  a [[SERVICE LINK |  ServiceLink]] that references two different [[stop points| ScheduledStopPoint]] of a specifed version. 
 ```
    <scheduledStopPoints>
 		<ScheduledStopPoint version="001"  id="mybus:SSP0001">
@@ -79,9 +85,9 @@ The following example example shows  a [[SERVICE LINK |  ServiceLink]] that refe
 		</ServiceLink>
    </serviceLinks>
 ```
-### Example - Unvalidated reference; External reference,  no version
-The following e ample example shows the same link using   **unvalidated** references,
- 
+### Example - Unvalidated (External) reference;   no version
+The following  example shows the same link using   **unvalidated** references,
+ ```
    <serviceLinks>
 		<ServiceLink version="002"  id="mybus:SSP0001+SSP0002">
 			<Distance>1.12</Distance>
@@ -90,8 +96,8 @@ The following e ample example shows the same link using   **unvalidated** refere
 		</ServiceLink>
    </serviceLinks>
 ```
-```
-### Example - Unvalidated reference, External reference with version indicated
+ 
+### Example - Unvalidated (External) reference;  with version indicated
 Sometimes it is useful to indicate a version on an external reference. This can be done using the auxilliary ** versionRef** attribute. 
 The following eample example shows the same link using   **unvalidated** external  references,
 ```
@@ -106,9 +112,9 @@ The following eample example shows the same link using   **unvalidated** externa
 
 # Further Points
 
-###Separate instance versions
-It is possible to have two  seperate versions of the same entity in the same NeTEx Xml document  
-For exmaple teh following is allowed
+### Separate instance versions
+It is possible to have two  seperate versions of the same entity in the same  [[NeTEx Xml document | NeTExXmlDocument]].
+For example, the following is allowed
 ```
   <ScheduledStopStopPoint id="A" version="001">  <:::: </ScheduledStopStopPoint>
   <ScheduledStopStopPoint id="A" version="002">  :::: </ScheduledStopStopPoint>
