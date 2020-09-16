@@ -56,7 +56,7 @@ In consequence, referential integrity constraints are only validated if teh key 
  * If the **version** attribute is** present** the reference will be validated
  * If the **version** attribute is **missing**, the reference will note be validated
 
-This makes it possible to decide on an individual basis whether references are **internal** (within the same [[NeTEx XML document | NetexXmlDocument]])  or **external** (in a separate document ),
+This makes it possible to decide on an individual basis whether references are **internal** (within the same [[NeTEx XML document | NeTExXmlDocument]])  or **external** (in a separate document ),
 
 ## Examples
 ### Example -Validated reference
