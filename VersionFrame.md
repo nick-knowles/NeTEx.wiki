@@ -1,8 +1,13 @@
-Within a [[NeTEx XML Document]], NeTEx data is organized within  containers called VERSION FRAMEs.  There are different types of specific VERSION FRAME, each intended as a set of related data elements for a given functional area,  for example, a   [[SERVICE FRAME | ServiceFrame]] has [[SCHEDULED STOP POINT |  | ScheduledStopPoint]], [[LINE | Line]], [[ROUTE | Route]] and  other data  describing elements making up the transport network;  a [[TIMETABLE FRAME  | TimeTableFrame]] has data on the [[SERVICE JOURNEYs |ServiceJourney]] making up a timetable; and a [[SERVICE CALENDAR FRAME | ServiceCalendarFrame]] contains [[DAY TYPEs| DayTypes]] and other elements defining temporal conditions that apply to other elements.  A [[COMPOSITE FRAME | CompositeFrame]] can be used to group other frames (but frames cannot be nested otherwise). Within a specific frame, elements of different types (stops, lines, journeys, etc) are each grouped under a specific tag, usually in the plural of the content element, for example , **__scheduledStopPoints__**, for a set of [[SCHEDULED STOP POINT | ScheduledStopPoint]] elements. A [[GENERAL FRAME | GeneralFrame]] can contain any element in any order.  
+Within a [[NeTEx XML Document]], NeTEx data is organized within  containers called VERSION FRAMEs.  
+
+There are different types of specific VERSION FRAME, each intended as a set of related data elements for a given functional area,  for example;
+* A [[SERVICE FRAME | ServiceFrame]] has [[SCHEDULED STOP POINT |  | ScheduledStopPoint]], [[LINE | Line]], [[ROUTE | Route]] and  other data  describing elements making up the transport network; 
+* A [[TIMETABLE FRAME  | TimeTableFrame]] has data on the [[SERVICE JOURNEYs |ServiceJourney]] making up a timetable; 
+* A [[SERVICE CALENDAR FRAME | ServiceCalendarFrame]] contains [[DAY TYPEs| DayTypes]] and other elements defining temporal conditions that apply to other elements.  
+
+A [[COMPOSITE FRAME | CompositeFrame]] can be used to group other frames (but frames cannot be nested otherwise). Within a specific frame, elements of different types (stops, lines, journeys, etc) are each grouped under a specific tag, usually named as the plural of the content element, for example , **__scheduledStopPoints__**, for a set of [[SCHEDULED STOP POINT | ScheduledStopPoint]] elements. A [[GENERAL FRAME | GeneralFrame]] can contain any element in any order.  
 
 The data within a given frame should be consistent and coherent and is all subject to any [[VALIDITY CONDITIONs | ValidityCondition]] that attach to the frame.
-
-
  
 ***
 ## Example 
@@ -59,7 +64,20 @@ Here's an example of a simple  [[SERVICE FRAME]] containing a [[LINE]]  and two 
 
 __A set of [[VERSIONs | Version]] referring to a same [[DATA SOURCE | DataSource]]  and belonging to the same [[TYPE OF FRAME| TypeOfFrame]]. A FRAME may be restricted by [[VALIDITY CONDITIONs| ValidityCondition]].__
 
+
+ 
 ***
+## Specific frame types
+* [[COMPOSITE FRAME | CompositeFrame]] : container for grouping other frames.
+* [[RESOURCE FRAME | ServiceFrame]] : common elements such as [[ORGANISATIONs | Organisation]] and [[RESPONSIBILITY SETS|  ResponsibilitySet]].
+* [[SITE FRAME | ServiceFrame]] :  elements defining the [[places| PLACE]] relevant to the transport  network.
+* [[SERVICE FRAME | ServiceFrame]] :  elements defining the transport network.
+* [[TIMETABLE FRAME  | TimeTableFrame]] elements  making up a timetable.
+* [[FARE FRAME  | FareFrame]] elements  defining  up a transport  [[FARE PRODUCTs | FareProduct]]  and [[prices| FarePrice]].
+* [[SERVICE CALENDAR FRAME | ServiceCalendarFrame]] contains [[DAY TYPEs| DayTypes]] and other  temporal conditions.  
+* [[GENERAL FRAME | GeneralFrame]] can contain any element in any order.  
+***
+
 ## Further points
 
 ### Organising Frames
