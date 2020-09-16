@@ -69,8 +69,8 @@ __A set of [[VERSIONs | Version]] referring to a same [[DATA SOURCE | DataSource
 ***
 ## Specific frame types
 * [[COMPOSITE FRAME | CompositeFrame]] : container for grouping other frames.
-* [[RESOURCE FRAME | ServiceFrame]] : common elements such as [[ORGANISATIONs | Organisation]] and [[RESPONSIBILITY SETS|  ResponsibilitySet]].
-* [[SITE FRAME | ServiceFrame]] :  elements defining the [[places| PLACE]] relevant to the transport  network.
+* [[RESOURCE FRAME | ResourceFrame]] : common elements such as [[ORGANISATIONs | Organisation]] and [[RESPONSIBILITY SETS|  ResponsibilitySet]].
+* [[SITE FRAME | SiteFrame]] :  elements defining the [[places| PLACE]] relevant to the transport  network.
 * [[SERVICE FRAME | ServiceFrame]] :  elements defining the transport network.
 * [[TIMETABLE FRAME  | TimeTableFrame]] elements  making up a timetable.
 * [[FARE FRAME  | FareFrame]] elements  defining  up a transport  [[FARE PRODUCTs | FareProduct]]  and [[prices| FarePrice]].
