@@ -57,8 +57,7 @@ Here's an example of a simple  [[SERVICE FRAME]] containing a [[LINE]]  and two 
 ***
 ## [[Transmodel]] definition 
 
-__A set of VERSIONS referring to a same DATA SOURCE and belonging to the same TYPE OF FRAME. A FRAME may be restricted by VALIDITY CONDITIONs.__
-
+__A set of [[VERSIONs | Version]] referring to a same [[DATA SOURCE | DataSource]]  and belonging to the same [[TYPE OF FRAME| TypeOfFrame]]. A FRAME may be restricted by [[VALIDITY CONDITIONs| ValidityCondition].__
 
 ***
 ## Further points
