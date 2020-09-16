@@ -67,6 +67,11 @@ The purpose of a CODESPACE is to make NeTEx neutral as to the identifier systems
 
 An application processing a document is expected to understand any rules peculiar to interpreting a specific CODESPACE . 
 
-One or more CODESPACEs can  also be associated with  each [[ADMINISTRATIVE ZONE]] to reserve their use for the allocation of identifiers to new entities within that zone.
 
-A single CODESPACE may cover multiple types of different element, provided the identifiers and class context are unique within it (see discussion of [[Xml Integrity rules | XmlIntegrityRules]] and [[NeTEx Identifier uniqueness| NeTExIdentifierUniqueness]]. For example, [[TOPOGRAPHIC PLACE]]s in the UK National Public Transport Gazetteer all begin with ‘E,’ UK NaPTAN SCHEDULED STOP POINT ids all begin with a numeric area prefix and have a 0, or 1 in the fourth place, while UK NaPTAN STOP AREA ids are similar to SCHEDULED STOP POINTs but have a ‘G’ in the fourth place (and moreover are different element types). Thus they have distinct scopes and – so could all be placed in in a single ‘NaPTAN’ CODESPACE. 
+### Using CODESPACEs to manage the distributed allocation of codes
+One or more CODESPACE ASSIGNMENTs can  also be associated with  each [[ADMINISTRATIVE ZONE]] to reserve the use  of a specific prefix or range of code values for the allocation of identifiers to new entities within that zone. This allows the  allocation of codes for new entities to be distributed to spearate [[ORGANISATIONS]]responsible for each [[ADMINISTATIVE AREA]], i.e. the  central 'registar'    can delegate the responsibility to issue unique codes to other organisations.
+
+### Combining different types of element into the same CODESPACE
+A single CODESPACE may cover multiple types of different element, provided the identifiers and class context are unique within it (see discussion of [[Xml Integrity rules | XmlIntegrityRules]] and [[NeTEx Identifier uniqueness| NeTExIdentifierUniqueness]]. 
+
+For example, [[TOPOGRAPHIC PLACE]]s in the UK National Public Transport Gazetteer all begin with ‘E,’ UK NaPTAN SCHEDULED STOP POINT ids all begin with a numeric area prefix and have a 0, or 1 in the fourth place, while UK NaPTAN STOP AREA ids are similar to SCHEDULED STOP POINTs but have a ‘G’ in the fourth place.  Thus they have distinct scopes and – so could all be placed in a single ‘NaPTAN’ CODESPACE. 
